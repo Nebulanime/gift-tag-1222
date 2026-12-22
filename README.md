@@ -8,6 +8,9 @@ A one-line gift tag from the least expected sender under the tree:
 the smoke alarm, which witnessed what Dad did to the turkey and is
 now offering a scarf as hush money. Deadpan `To:`/`From:` formatting,
 a tiny blackmail twist, and a warm "Merry Christmas." to close.
+The smoke alarm works as sender because it is the kitchen's ignored
+witness: it was present for the turkey disaster, yet nobody expects
+it to keep receipts or negotiate.
 
 ## Usage
 
